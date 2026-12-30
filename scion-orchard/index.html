@@ -14,10 +14,10 @@
 <meta property="og:url" content="https://agenticcorelabs.github.io/scion-orchard/">
 <meta property="og:title" content="Scion-Orchard: open source version control for people and AI agents">
 <meta property="og:description" content="Let AI do the work. Keep the last word. A single source of truth for people and AI, with a signed history and a key for each AI.">
-<meta property="og:image" content="https://agenticcorelabs.github.io/scion-orchard/img/card.jpg">
+<meta property="og:image" content="https://agenticcorelabs.github.io/scion-orchard/img/card.jpg?v=2">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="618">
-<meta property="og:image:alt" content="A robot hand holds a young branch on a tree while a person ties it in place. Text: Let AI do the work. Keep the last word.">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Text: Let AI do the work. Keep the last word. Scattered notes and chats go into one Playbook. Inside it are the code map and checked words. AI does the steps, and a person says yes. Below it is a signed store, on your machine or server. Four answers come out: what changed and why, what each word means, what waits for a yes, and what is out of date.">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -26,7 +26,7 @@
   "name": "Scion-Orchard",
   "description": "Open source version control for people and AI agents, with its own verifiable store.",
   "url": "https://agenticcorelabs.github.io/scion-orchard/",
-  "image": "https://agenticcorelabs.github.io/scion-orchard/img/card.jpg",
+  "image": "https://agenticcorelabs.github.io/scion-orchard/img/card.jpg?v=2",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "Windows, Linux",
   "softwareVersion": "0.1.0",
@@ -36,7 +36,7 @@
   "sameAs": ["https://github.com/AgenticCoreLabs/scion-orchard-rs", "https://github.com/AgenticCoreLabs/scion-orchard-js"]
 }
 </script>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Go to the text</a>
@@ -49,6 +49,7 @@
       <a href="#how">How it works</a>
       <a href="#playbook">Playbook</a>
       <a href="#who">Who it is for</a>
+      <a href="#demos">Demos</a>
       <a href="#editions">Get it</a>
     </nav>
   </div>
@@ -57,10 +58,6 @@
 <main id="main">
 
 <section class="hero">
-  <picture>
-    <source media="(max-width: 600px)" srcset="img/graft-phone.webp" width="1000" height="883">
-    <img src="img/graft.webp" width="1920" height="988" fetchpriority="high" alt="A robot hand holds a young branch on an old tree. A person ties it in place with a green cord.">
-  </picture>
   <div class="wrap">
     <div class="words">
       <p class="what">Open source version control for people and AI agents</p>
@@ -73,6 +70,10 @@
       <p class="facts">v0.1.0, early release. Free under Apache-2.0. Works next to Git, on your own computer.</p>
     </div>
   </div>
+  <picture>
+    <source media="(max-width: 900px)" srcset="img/playbook-hero-phone.webp" width="1170" height="2040">
+    <img src="img/playbook-hero.webp" width="2560" height="1048" fetchpriority="high" alt="Scattered notes and chats go into one Playbook. Inside it are the code map and checked words. AI does the steps, and a person says yes. Below it is a signed store, on your machine or server. Four answers come out: what changed and why, what each word means, what waits for a yes, and what is out of date.">
+  </picture>
 </section>
 
 <section class="wrap split" id="truth">
@@ -116,17 +117,18 @@
   src/api.js::postOrder        <span class="far">calls    </span>3<span class="far">      100%</span>
   src/api.js                   <span class="far">imports  </span>3<span class="far">      100%</span></code></pre>
   </div>
-  <p class="note">Real output of the JavaScript edition, from the sample shop in the project<span class="small">, without two columns on a small screen</span>. Treat it as a strong hint: the map can miss a link.<span class="far"> The percent says how sure it is of a link it found.</span> It reads JavaScript, TypeScript, Python, Go, Java, C#, Rust, Ruby and SQL.</p>
+  <p class="note">Real output of the JavaScript edition, from the sample shop in the <a href="https://github.com/AgenticCoreLabs/scion-orchard-demos">demos</a><span class="small">, without two columns on a small screen</span>. Treat it as a strong hint: the map can miss a link.<span class="far"> The percent says how sure it is of a link it found.</span> It reads JavaScript, TypeScript, Python, Go, Java, C#, Rust, Ruby and SQL.</p>
 </section>
 
 <section class="wrap" id="ask">
   <h2>The AI asks. You decide.</h2>
-  <p class="lead">A scion is a young branch. A gardener ties it to a strong tree, and decides which branch stays. Here the AI grows the branch, and you are the gardener.</p>
+  <p class="lead">The AI works beside you, and offers you its change. You look at it, and you decide if it comes in.</p>
   <ol class="steps">
     <li><h3>The AI works on its own line</h3><p>It has its own key and its own folder. It cannot change the rules or undo your work.</p></li>
     <li><h3>You see what its change reaches</h3><p>The map of the code shows what depends on it. You look at it before it is yours.</p></li>
     <li><h3>You bring it in, or you don't</h3><p>The change is signed with your key. In a team, a change by an AI also waits for the yes of another person, unless you are set as trusted.</p></li>
   </ol>
+  <p class="lead">AGENTS.md and SKILL.md ask the AI to behave. <span class="name">Scion-Orchard</span> enforces it in a signed store.</p>
 <pre class="talk" role="group" tabindex="0" aria-label="What the AI gets when it tries to pass you"><code><span class="who">The AI tries to pass you:</span>
 <b>$ orchard undo --line main</b>
 <span class="no">Refused</span> (NOT_ALLOWED): A line is moved back or forward by a person, signing with their own key.
@@ -186,7 +188,7 @@
       <p class="hint note">The <span class="late">amber words</span> are business words that a person checks.</p>
   <figure>
     <div class="wide" tabindex="0" role="group" aria-label="Picture of a Playbook with AI agents"><img class="big" src="img/playbook-agents.svg" width="1322" height="958" loading="lazy" alt="A Playbook with six phases from left to right. From top to bottom: one person, the lead, and five AI agents named scout, analyst, runner, checker and maker. Five phases can wait for a word that a person must check"></div>
-    <figcaption class="note"><a href="https://github.com/morluto/rea">REA</a> is an open tool with which an AI looks inside software. The picture is drawn by a script from an example in the project. The wait for a checked word is off until you turn it on. <a href="img/playbook-agents.svg">Open the full picture</a></figcaption>
+    <figcaption class="note"><a href="https://github.com/morluto/rea">REA</a> is an open tool with which an AI looks inside software. The picture is drawn by a script from an example in the <a href="https://github.com/AgenticCoreLabs/scion-orchard-demos">demos</a>. The wait for a checked word is off until you turn it on. <a href="img/playbook-agents.svg">Open the full picture</a></figcaption>
   </figure>
     </div>
     <div class="view teams">
@@ -215,7 +217,7 @@
       <p class="hint note">The <span class="late">amber words</span> are business words that a person checks.</p>
   <figure>
     <div class="wide" tabindex="0" role="group" aria-label="Picture of a Playbook"><img src="img/playbook.svg" width="1128" height="676" loading="lazy" alt="A go-to-market Playbook: five phases from left to right, three teams from top to bottom, and the business words that three of the phases can wait for"></div>
-    <figcaption class="note">The picture is drawn by a script from an example in the project. The wait for a checked word is off until you turn it on. <a href="img/playbook.svg">Open the full picture</a></figcaption>
+    <figcaption class="note">The picture is drawn by a script from an example in the <a href="https://github.com/AgenticCoreLabs/scion-orchard-demos">demos</a>. The wait for a checked word is off until you turn it on. <a href="img/playbook.svg">Open the full picture</a></figcaption>
   </figure>
     </div>
   </div>
@@ -260,6 +262,24 @@ bin/orchard --help</code></pre>
       <p class="links"><a class="button" href="https://github.com/AgenticCoreLabs/scion-orchard-js">Get the JavaScript edition</a> <a href="https://github.com/AgenticCoreLabs/scion-orchard-js/blob/main/docs/GETTING-STARTED.md">Getting started with JavaScript</a></p>
     </article>
   </div>
+</section>
+
+<section class="wrap split" id="demos">
+  <div>
+    <h2>Demos and examples</h2>
+    <p class="lead">Play a demo before you use your own files. Each one is a page of commands, for both editions.</p>
+    <p class="links"><a class="button" href="https://github.com/AgenticCoreLabs/scion-orchard-demos">Open the demos</a></p>
+  </div>
+  <dl>
+    <dt>The sample shop</dt>
+    <dd>Five commands to your first answer. Then an AI offers a change, and you decide.</dd>
+    <dt>Three teams, one Playbook</dt>
+    <dd>Marketing, sales and success work in order. A step waits until a person has checked a business word.</dd>
+    <dt>A small company</dt>
+    <dd>Teams, a closed folder, a new person, a working day, and somebody who leaves.</dd>
+    <dt>Agents look inside an app</dt>
+    <dd>One person and five AI agents work step by step. Each step ends with the yes of the person.</dd>
+  </dl>
 </section>
 
 <section class="wrap split" id="status">
