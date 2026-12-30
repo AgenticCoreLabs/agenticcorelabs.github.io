@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scion-Orchard: version control for people and AI agents</title>
-<meta name="description" content="Open source version control for people and AI agents. See what a change can reach, give each AI its own key, and keep a signed history. Free.">
+<meta name="description" content="A single source of truth for people and AI. Open source version control that shows what a change can reach and keeps a signed history. Free.">
 <link rel="canonical" href="https://agenticcorelabs.github.io/scion-orchard/">
 <link rel="icon" href="img/icon.svg?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/icon-180.png?v=2">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Scion-Orchard">
 <meta property="og:url" content="https://agenticcorelabs.github.io/scion-orchard/">
 <meta property="og:title" content="Scion-Orchard: open source version control for people and AI agents">
-<meta property="og:description" content="Let AI do the work. Keep the last word. A signed history, a key for each AI, and one store that people and AI both read.">
+<meta property="og:description" content="Let AI do the work. Keep the last word. A single source of truth for people and AI, with a signed history and a key for each AI.">
 <meta property="og:image" content="https://agenticcorelabs.github.io/scion-orchard/img/card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="618">
@@ -45,6 +45,7 @@
   <div class="wrap bar">
     <a href="#main" class="logo"><img src="img/logo.svg" alt="Scion-Orchard" width="184" height="44"></a>
     <nav aria-label="Page">
+      <a href="#truth">Source of truth</a>
       <a href="#how">How it works</a>
       <a href="#playbook">Playbook</a>
       <a href="#who">Who it is for</a>
@@ -64,13 +65,32 @@
     <div class="words">
       <p class="what">Open source version control for people and AI agents</p>
       <h1>Let AI do the work. <em>Keep the last word.</em></h1>
-      <p class="lead"><span class="name">Scion-Orchard</span> shows what a change can reach, before you make it. It gives each AI its own key, which cannot sign for you. And it writes down who changed what, and why.</p>
+      <p class="lead"><span class="name">Scion-Orchard</span> is a <strong>single source of truth</strong> for people and AI. It shows what a change can reach, before you make it. It gives each AI its own key, which cannot sign for you. And it writes down who changed what, and why.</p>
       <p class="buttons">
         <a class="button main" href="https://github.com/AgenticCoreLabs/scion-orchard-rs">Rust edition</a>
         <a class="button" href="https://github.com/AgenticCoreLabs/scion-orchard-js">JavaScript edition</a>
       </p>
       <p class="facts">v0.1.0, early release. Free under Apache-2.0. Works next to Git, on your own computer.</p>
     </div>
+  </div>
+</section>
+
+<section class="wrap split" id="truth">
+  <div>
+    <h2>A single source of truth. For people and AI.</h2>
+    <p class="lead">Ask five people or five AI agents what "active customer" means, and you can get five answers. <span class="name">Scion-Orchard</span> keeps one answer, signed, in one store that people and AI both read.</p>
+  </div>
+  <div>
+  <table>
+    <thead><tr><th scope="col">Your question</th><th scope="col">Where the answer is</th></tr></thead>
+    <tbody>
+      <tr><td>Who changed this, and why?</td><td>The signed history</td></tr>
+      <tr><td>What does this word mean here?</td><td>One page for each word, checked by its owner</td></tr>
+      <tr><td>How do we do this work?</td><td>Your Playbook</td></tr>
+      <tr><td>What did we decide?</td><td>The list of decisions</td></tr>
+    </tbody>
+  </table>
+  <p>When the code behind a checked word changes, the word shows <span class="late">out of date</span>. It does not stay wrong in silence.</p>
   </div>
 </section>
 
@@ -125,25 +145,6 @@
 <pre class="talk" role="group" tabindex="0" aria-label="What verify says about a store that was changed in secret"><code><b>$ orchard verify</b>
 <span class="no">PROBLEMS FOUND: 4.</span> Nothing was repaired.<span class="row">the log "changes" is broken at row 2</span><span class="row">change row 2 does not hash to its id</span><span class="row">the change c_f79f51... is not signed by the key it names as its author</span></code></pre>
     <p class="note">Real output of the JavaScript edition, shortened. A signature shows which key was used, not who used it.</p>
-  </div>
-</section>
-
-<section class="wrap split" id="truth">
-  <div>
-    <h2>A single source of truth. For people and AI.</h2>
-    <p class="lead">Ask five people or five AI agents what "active customer" means, and you can get five answers. <span class="name">Scion-Orchard</span> keeps one answer, signed, in one store that people and AI both read.</p>
-  </div>
-  <div>
-  <table>
-    <thead><tr><th scope="col">Your question</th><th scope="col">Where the answer is</th></tr></thead>
-    <tbody>
-      <tr><td>Who changed this, and why?</td><td>The signed history</td></tr>
-      <tr><td>What does this word mean here?</td><td>One page for each word, checked by its owner</td></tr>
-      <tr><td>How do we do this work?</td><td>Your Playbook</td></tr>
-      <tr><td>What did we decide?</td><td>The list of decisions</td></tr>
-    </tbody>
-  </table>
-  <p>When the code behind a checked word changes, the word shows <span class="late">out of date</span>. It does not stay wrong in silence.</p>
   </div>
 </section>
 
