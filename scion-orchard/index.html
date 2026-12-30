@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scion-Orchard: version control for people and AI agents</title>
+<meta name="description" content="Open source version control for people and AI agents. See what a change can reach, give each AI its own key, and keep a signed history. Free.">
+<link rel="canonical" href="https://agenticcorelabs.github.io/scion-orchard/">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<meta name="theme-color" content="#121614">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scion-Orchard">
+<meta property="og:url" content="https://agenticcorelabs.github.io/scion-orchard/">
+<meta property="og:title" content="Scion-Orchard: open source version control for people and AI agents">
+<meta property="og:description" content="Let AI do the work. Keep the last word. A signed history, a key for each AI, and one store that people and AI both read.">
+<meta property="og:image" content="https://agenticcorelabs.github.io/scion-orchard/img/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="618">
+<meta property="og:image:alt" content="A robot hand holds a young branch on a tree while a person ties it in place. Text: Let AI do the work. Keep the last word.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Scion-Orchard",
+  "description": "Open source version control for people and AI agents, with its own verifiable store.",
+  "url": "https://agenticcorelabs.github.io/scion-orchard/",
+  "image": "https://agenticcorelabs.github.io/scion-orchard/img/card.jpg",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows, Linux",
+  "softwareVersion": "0.1.0",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Organization", "name": "AgenticCoreLabs", "url": "https://github.com/AgenticCoreLabs" },
+  "sameAs": ["https://github.com/AgenticCoreLabs/scion-orchard-rs", "https://github.com/AgenticCoreLabs/scion-orchard-js"]
+}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Go to the text</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a href="#main" class="logo"><img src="img/logo.svg" alt="Scion-Orchard" width="184" height="44"></a>
+    <nav aria-label="Page">
+      <a href="#how">How it works</a>
+      <a href="#playbook">Playbook</a>
+      <a href="#who">Who it is for</a>
+      <a href="#editions">Get it</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <picture>
+    <source media="(max-width: 600px)" srcset="img/graft-phone.webp" width="1000" height="883">
+    <img src="img/graft.webp" width="1920" height="988" fetchpriority="high" alt="A robot hand holds a young branch on an old tree. A person ties it in place with a green cord.">
+  </picture>
+  <div class="wrap">
+    <div class="words">
+      <p class="what">Open source version control for people and AI agents</p>
+      <h1>Let AI do the work. <em>Keep the last word.</em></h1>
+      <p class="lead"><span class="name">Scion-Orchard</span> shows what a change can reach, before you make it. It gives each AI its own key, which cannot sign for you. And it writes down who changed what, and why.</p>
+      <p class="buttons">
+        <a class="button main" href="https://github.com/AgenticCoreLabs/scion-orchard-rs">Rust edition</a>
+        <a class="button" href="https://github.com/AgenticCoreLabs/scion-orchard-js">JavaScript edition</a>
+      </p>
+      <p class="facts">v0.1.0, early release. Free under Apache-2.0. Works next to Git, on your own computer.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="how">
+  <h2>See what breaks. Before it breaks.</h2>
+  <p class="lead">One question, before anyone touches the code: what depends on this function?</p>
+  <div class="proof">
+    <svg viewBox="0 0 300 330" role="img" aria-label="withTax is used by totalPrice. totalPrice is used by checkout and invoiceText. checkout is used by postOrder.">
+      <g fill="none" stroke="#6E7872" stroke-width="2"><path d="M24 40V290M24 124C24 164 150 150 150 194"/></g>
+      <g fill="#1A1F1C" stroke="#F2F4F2" stroke-width="3.5"><circle cx="24" cy="116" r="9"/><circle cx="24" cy="204" r="9"/><circle cx="150" cy="204" r="9"/><circle cx="24" cy="292" r="9"/></g>
+      <circle cx="24" cy="28" r="9" fill="#1A1F1C" stroke="#3EB8A4" stroke-width="3.5"/>
+      <g fill="#F2F4F2" font-size="16" font-weight="700"><text x="44" y="27">withTax</text><text x="44" y="115">totalPrice</text><text x="44" y="203">checkout</text><text x="170" y="203">invoiceText</text><text x="44" y="291">postOrder</text></g>
+      <g fill="#9DA6A1" font-size="14"><text x="44" y="46">you change this one</text><text x="44" y="134">prices.js</text><text x="44" y="222">checkout.js</text><text x="170" y="222">invoice.js</text><text x="44" y="310">api.js, three links away</text></g>
+    </svg>
+<pre role="group" tabindex="0" aria-label="The command and its output"><code><b>$ orchard affected withTax</b>
+<span class="say">If src/prices.js::withTax changes its contract, 7 pieces are affected:</span>
+  piece                        <span class="far">over     </span>links<span class="far">  confidence</span>
+  src/prices.js::totalPrice    <span class="far">calls    </span>1<span class="far">      100%</span>
+  src/invoice.js::invoiceText  <span class="far">calls    </span>2<span class="far">      100%</span>
+  src/invoice.js               <span class="far">imports  </span>2<span class="far">      100%</span>
+  src/checkout.js::checkout    <span class="far">calls    </span>2<span class="far">      100%</span>
+  src/checkout.js              <span class="far">imports  </span>2<span class="far">      100%</span>
+  src/api.js::postOrder        <span class="far">calls    </span>3<span class="far">      100%</span>
+  src/api.js                   <span class="far">imports  </span>3<span class="far">      100%</span></code></pre>
+  </div>
+  <p class="note">Real output of the JavaScript edition, from the sample shop in the project<span class="small">, without two columns on a small screen</span>. Treat it as a strong hint: the map can miss a link.<span class="far"> The percent says how sure it is of a link it found.</span> It reads JavaScript, TypeScript, Python, Go, Java, C#, Rust, Ruby and SQL.</p>
+</section>
+
+<section class="wrap" id="ask">
+  <h2>The AI asks. You decide.</h2>
+  <p class="lead">A scion is a young branch. A gardener ties it to a strong tree, and decides which branch stays. Here the AI grows the branch, and you are the gardener.</p>
+  <ol class="steps">
+    <li><h3>The AI works on its own line</h3><p>It has its own key and its own folder. It cannot change the rules or undo your work.</p></li>
+    <li><h3>You see what its change reaches</h3><p>The map of the code shows what depends on it. You look at it before it is yours.</p></li>
+    <li><h3>You bring it in, or you don't</h3><p>The change is signed with your key. In a team, a change by an AI also waits for the yes of another person, unless you are set as trusted.</p></li>
+  </ol>
+<pre class="talk" role="group" tabindex="0" aria-label="What the AI gets when it tries to pass you"><code><span class="who">The AI tries to pass you:</span>
+<b>$ orchard undo --line main</b>
+<span class="no">Refused</span> (NOT_ALLOWED): A line is moved back or forward by a person, signing with their own key.
+<b>$ orchard rules set trusted=helper</b>
+<span class="no">Refused</span> (NEVER_AUTOMATIC): The rule book changes only with the owner's signature.</code></pre>
+  <p class="note">Real answers of the JavaScript edition, shortened. "helper" is the name of the AI. Lock your own key with a passphrase: an AI on your computer can read your files, and your key is a file.</p>
+</section>
+
+<section class="wrap split" id="proof">
+  <div>
+    <h2>A chat summary is not proof.</h2>
+    <p class="lead">An AI can tell you what it did. <span class="name">Scion-Orchard</span> keeps a copy of your files, shows what changed, and signs every change. It masks values that look like secrets, but it can miss one.</p>
+    <p>We opened the store with another tool, and made a change by the AI look like a change by the person. One command found it.</p>
+  </div>
+  <div>
+<pre class="talk" role="group" tabindex="0" aria-label="What verify says about a store that was changed in secret"><code><b>$ orchard verify</b>
+<span class="no">PROBLEMS FOUND: 4.</span> Nothing was repaired.<span class="row">the log "changes" is broken at row 2</span><span class="row">change row 2 does not hash to its id</span><span class="row">the change c_f79f51... is not signed by the key it names as its author</span></code></pre>
+    <p class="note">Real output of the JavaScript edition, shortened. A signature shows which key was used, not who used it.</p>
+  </div>
+</section>
+
+<section class="wrap split" id="truth">
+  <div>
+    <h2>A single source of truth. For people and AI.</h2>
+    <p class="lead">Ask five people or five AI agents what "active customer" means, and you can get five answers. <span class="name">Scion-Orchard</span> keeps one answer, signed, in one store that people and AI both read.</p>
+  </div>
+  <div>
+  <table>
+    <thead><tr><th scope="col">Your question</th><th scope="col">Where the answer is</th></tr></thead>
+    <tbody>
+      <tr><td>Who changed this, and why?</td><td>The signed history</td></tr>
+      <tr><td>What does this word mean here?</td><td>One page for each word, checked by its owner</td></tr>
+      <tr><td>How do we do this work?</td><td>Your Playbook</td></tr>
+      <tr><td>What did we decide?</td><td>The list of decisions</td></tr>
+    </tbody>
+  </table>
+  <p>When the code behind a checked word changes, the word shows <span class="late">out of date</span>. It does not stay wrong in silence.</p>
+  </div>
+</section>
+
+<section class="wrap" id="playbook">
+  <h2>The software is the Playbook.</h2>
+  <p class="lead">A Playbook is how your work is done, written in plain English: the steps, and who does each one. AI agents do the steps, and no step is final before a person says yes. It is yours: you, and the people you trust, decide what is in it.</p>
+  <div class="views" role="group" aria-label="Two example Playbooks">
+    <input type="radio" name="view" id="view-agents" checked><label for="view-agents">One person and five AI agents</label>
+    <input type="radio" name="view" id="view-teams"><label for="view-teams">Three teams</label>
+    <div class="view agents">
+      <p>This Playbook looks inside an app and proves what it found. Each AI agent has one job, and one of them only tries to prove the others wrong. The person who leads says yes to every step.</p>
+      <ol class="phases">
+        <li><b>Connect</b> <span class="late">trusted source</span><ul>
+          <li class=person>Install <span>Lead, a person</span></li>
+          <li>Check <span>Scout, an AI agent</span></li>
+        </ul></li>
+        <li><b>Question</b> <span class="late">permission to look</span><ul>
+          <li class=person>Ask <span>Lead, a person</span></li>
+          <li class=person>Permission <span>Lead, a person</span></li>
+        </ul></li>
+        <li><b>Look</b><ul>
+          <li>Route <span>Scout, an AI agent</span></li>
+          <li>Read <span>Analyst, an AI agent</span></li>
+        </ul></li>
+        <li><b>Run</b> <span class="late">safe run</span><ul>
+          <li>Plan <span>Runner, an AI agent</span></li>
+          <li>Watch <span>Runner, an AI agent</span></li>
+        </ul></li>
+        <li><b>Prove</b> <span class="late">proven</span><ul>
+          <li>Findings <span>Analyst, an AI agent</span></li>
+          <li>Challenge <span>Checker, an AI agent</span></li>
+        </ul></li>
+        <li><b>Build</b> <span class="late">own version</span><ul>
+          <li>Make <span>Maker, an AI agent</span></li>
+          <li>Compare <span>Checker, an AI agent</span></li>
+          <li>Save <span>Scout, an AI agent</span></li>
+        </ul></li>
+      </ol>
+      <p class="hint note">The <span class="late">amber words</span> are business words that a person checks.</p>
+  <figure>
+    <div class="wide" tabindex="0" role="group" aria-label="Picture of a Playbook with AI agents"><img class="big" src="img/playbook-agents.svg" width="1322" height="958" loading="lazy" alt="A Playbook with six phases from left to right. From top to bottom: one person, the lead, and five AI agents named scout, analyst, runner, checker and maker. Five phases can wait for a word that a person must check"></div>
+    <figcaption class="note"><a href="https://github.com/morluto/rea">REA</a> is an open tool with which an AI looks inside software. The picture is drawn by a script from an example in the project. The wait for a checked word is off until you turn it on. <a href="img/playbook-agents.svg">Open the full picture</a></figcaption>
+  </figure>
+    </div>
+    <div class="view teams">
+      <p>This Playbook brings a product to its first customers. Marketing, sales and success each do their own steps, and hand over to the next team.</p>
+      <ol class="phases">
+        <li><b>Positioning</b> <span class="late">ideal customer</span><ul>
+          <li>Brief <span>Marketing</span></li>
+        </ul></li>
+        <li><b>Demand</b><ul>
+          <li>Campaign <span>Marketing</span></li>
+          <li>First call <span>Sales</span></li>
+        </ul></li>
+        <li><b>Deal</b> <span class="late">qualified opportunity</span><ul>
+          <li>Discovery <span>Sales</span></li>
+          <li>Offer <span>Sales</span></li>
+        </ul></li>
+        <li><b>Onboarding</b><ul>
+          <li>Kickoff <span>Success</span></li>
+          <li>First result <span>Success</span></li>
+        </ul></li>
+        <li><b>Growth</b> <span class="late">active customer</span><ul>
+          <li>Health check <span>Success</span></li>
+          <li>Lessons <span>Marketing</span></li>
+        </ul></li>
+      </ol>
+      <p class="hint note">The <span class="late">amber words</span> are business words that a person checks.</p>
+  <figure>
+    <div class="wide" tabindex="0" role="group" aria-label="Picture of a Playbook"><img src="img/playbook.svg" width="1128" height="676" loading="lazy" alt="A go-to-market Playbook: five phases from left to right, three teams from top to bottom, and the business words that three of the phases can wait for"></div>
+    <figcaption class="note">The picture is drawn by a script from an example in the project. The wait for a checked word is off until you turn it on. <a href="img/playbook.svg">Open the full picture</a></figcaption>
+  </figure>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="who">
+  <h2>For one person, a solo entrepreneur or a company</h2>
+  <p class="lead">All use the same program and the same commands. There is no graphical screen: you type the commands, or your AI tool does.</p>
+  <div class="three">
+    <div><h3>One person</h3><p>For your own files or your own project. Let an AI change one folder, for an hour at a time. Look at its work, and bring it in yourself.</p><p class="yes">You say yes</p></div>
+    <div><h3>Solo entrepreneur</h3><p>For a business that you run alone. Product, marketing, sales and support each have a Playbook. AI agents do the daily steps, each one in its own folder.</p><p class="yes">You say yes</p></div>
+    <div><h3>Companies and teams</h3><p>Closed folders, separate roles and votes. Every AI has a key of its own, and a person who answers for it. The auditor reads the logs, and cannot change a file.</p><p class="yes">Other people say yes, by votes and roles</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="editions">
+  <h2>Two editions. Pick one.</h2>
+  <p class="lead">They are two separate projects with the same main features and the same store format.</p>
+  <div class="two">
+    <article>
+      <h3>Rust</h3>
+      <ul>
+        <li>Written in Rust, one program file</li>
+        <li>You need a current stable Rust, and you build it once</li>
+        <li>It has fewer commands than the JavaScript edition</li>
+      </ul>
+<pre role="group" tabindex="0" aria-label="Commands to get the Rust edition"><code>git clone https://github.com/AgenticCoreLabs/<wbr>scion-orchard-rs
+cd scion-orchard-rs
+cargo build --release</code></pre>
+      <p class="links"><a class="button main" href="https://github.com/AgenticCoreLabs/scion-orchard-rs">Get the Rust edition</a> <a href="https://github.com/AgenticCoreLabs/scion-orchard-rs/blob/main/docs/GETTING-STARTED.md">Getting started with Rust</a></p>
+    </article>
+    <article>
+      <h3>JavaScript</h3>
+      <ul>
+        <li>Runs on Node.js 24 or newer</li>
+        <li>No packages to install, and nothing to build</li>
+        <li>More than 380 commands, each one explained</li>
+      </ul>
+<pre role="group" tabindex="0" aria-label="Commands to get the JavaScript edition"><code>git clone https://github.com/AgenticCoreLabs/<wbr>scion-orchard-js
+cd scion-orchard-js
+bin/orchard --help</code></pre>
+      <p class="links"><a class="button" href="https://github.com/AgenticCoreLabs/scion-orchard-js">Get the JavaScript edition</a> <a href="https://github.com/AgenticCoreLabs/scion-orchard-js/blob/main/docs/GETTING-STARTED.md">Getting started with JavaScript</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="wrap split" id="status">
+  <div>
+    <h2>What is not proven yet</h2>
+  <p class="lead">This is version 0.1, the first release. You should know this before you use it.</p>
+  </div>
+  <div>
+  <ul class="plain">
+    <li>It was built and tried on Windows. Its tests also passed on Linux, for JavaScript in one earlier run. Nobody has tried it on macOS.</li>
+    <li>Only one small AI model has been connected so far, in a short trial of the Rust edition.</li>
+    <li>No company has used it for real yet, and no outside person has reviewed the code.</li>
+    <li>It guards its store. It does not guard your computer.</li>
+  </ul>
+  <p>The full list: <a href="https://github.com/AgenticCoreLabs/scion-orchard-rs/blob/main/docs/LIMITS.md">limits of the Rust edition</a> and <a href="https://github.com/AgenticCoreLabs/scion-orchard-js/blob/main/docs/LIMITS.md">limits of the JavaScript edition</a>.</p>
+  </div>
+</section>
+
+<section class="wrap split" id="questions">
+  <div><h2>Questions</h2></div>
+  <dl>
+    <dt>Does it replace Git?</dt>
+    <dd>No. It works next to Git. Your commits and branches stay as they are.</dd>
+    <dt>Is there an AI inside?</dt>
+    <dd>No. You bring your own AI tool. It is made for AI tools that can run commands, and a team can also use MCP. The page "Let an AI work" shows the first steps, for <a href="https://github.com/AgenticCoreLabs/scion-orchard-rs/blob/main/docs/USE-WITH-AI.md">Rust</a> and for <a href="https://github.com/AgenticCoreLabs/scion-orchard-js/blob/main/docs/USE-WITH-AI.md">JavaScript</a>.</dd>
+    <dt>Do I need an account or a server?</dt>
+    <dd>No. Your store is one folder on your own computer. A team with several computers can run its own server.</dd>
+    <dt>Is it part of another project named Scion?</dt>
+    <dd>No. <span class="name">Scion-Orchard</span> is made by AgenticCoreLabs. It is not connected to the projects named Scion by Google or by Anthropic.</dd>
+  </dl>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>Scion-Orchard is made by <a href="https://github.com/AgenticCoreLabs">AgenticCoreLabs</a>. Free under the Apache License 2.0.</p>
+    <p>Ask a question or report a problem: <a href="https://github.com/AgenticCoreLabs/scion-orchard-rs/issues">Rust issues</a>, <a href="https://github.com/AgenticCoreLabs/scion-orchard-js/issues">JavaScript issues</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
