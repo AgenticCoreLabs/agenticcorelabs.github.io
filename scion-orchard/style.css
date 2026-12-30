@@ -35,8 +35,8 @@ nav a:hover { color: var(--green-strong); }
 
 /* First view */
 .hero { position: relative; display: flex; align-items: center; min-height: min(38vw, 100vh - 80px, 900px); overflow: hidden; background: #05080A; border-bottom: 1px solid var(--line); }
-/* On every width: the whole robot hand, the cord and the face. Only the lower part of the arm is cut off */
-.hero picture img { position: absolute; top: 0; right: 0; width: auto; height: 112%; max-width: none; -webkit-mask-image: linear-gradient(to right, transparent, #000 40%); mask-image: linear-gradient(to right, transparent, #000 40%); }
+/* On every width the picture ends just below the person's lower hand, so no hand is cut off */
+.hero picture img { position: absolute; top: 0; right: 0; width: auto; height: 109%; max-width: none; -webkit-mask-image: linear-gradient(to right, transparent, #000 40%); mask-image: linear-gradient(to right, transparent, #000 40%); }
 .hero .wrap { position: relative; }
 .words { max-width: 560px; padding-block: 96px; }
 .what { font-weight: 700; margin-bottom: 16px; }
@@ -139,7 +139,7 @@ footer { margin-top: 96px; border-top: 1px solid var(--line); padding-block: 32p
 @media (max-width: 1040px) {
   nav { gap: 0 16px; }
   .hero { flex-direction: column-reverse; align-items: stretch; min-height: 0; }
-  .hero picture img { position: static; width: 100%; height: auto; aspect-ratio: 1920 / 880; object-fit: cover; object-position: 50% 0; -webkit-mask-image: none; mask-image: none; }
+  .hero picture img { position: static; width: 100%; height: auto; aspect-ratio: 1920 / 906; object-fit: cover; object-position: 50% 0; -webkit-mask-image: none; mask-image: none; }
   .words { padding-block: 48px 32px; max-width: none; }
   .facts { max-width: none; }
   section.wrap { padding-top: 64px; }
@@ -154,7 +154,7 @@ footer { margin-top: 96px; border-top: 1px solid var(--line); padding-block: 32p
 }
 
 @media (max-width: 600px) {
-  .hero picture img { aspect-ratio: 1000 / 815; }
+  .hero picture img { aspect-ratio: 1000 / 828; }
   pre { padding: 16px; }
   .far { display: none; }
   .small { display: inline; }
