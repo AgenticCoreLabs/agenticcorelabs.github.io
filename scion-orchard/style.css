@@ -131,6 +131,18 @@ dd code { color: var(--ink); }
 footer { margin-top: 96px; border-top: 1px solid var(--line); padding-block: 32px 48px; color: var(--grey); }
 .foot { display: grid; gap: 8px; }
 
+/* The question about counting visits, and the privacy page */
+button.button { font: inherit; font-weight: 700; cursor: pointer; }
+.ask-count { position: fixed; z-index: 2; right: 16px; bottom: 16px; width: min(400px, 100% - 32px); padding: 16px; background: var(--panel); border: 1px solid var(--edge); border-radius: 8px; font-size: 14px; line-height: 1.45; }
+.ask-count div { display: flex; gap: 8px; margin-top: 12px; }
+.ask-count .button { flex: 1; justify-content: center; }
+.privacy { padding-block: 64px 0; }
+.privacy h1 { font-size: clamp(30px, 4vw, 44px); }
+.privacy h2 { font-size: 22px; margin-top: 48px; }
+.privacy h2 ~ p, .privacy #count-choice { max-width: 68ch; margin-top: 16px; }
+.privacy .plain { margin-block: 16px 0; }
+#count-choice .button { margin-top: 16px; }
+
 /* Phone and small tablet */
 @media (max-width: 1040px) {
   /* The logo scrolls away, the menu stays as one line that you can move sideways */
@@ -182,7 +194,7 @@ footer { margin-top: 96px; border-top: 1px solid var(--line); padding-block: 32p
   .top { position: static; }
   :root { color-scheme: light; --page: #fff; --panel: #fff; --line: #bbb; --ink: #121614; --grey: #444; --green: #0f6b5d; --amber: #7a4f00; }
   .hero { --page: #fff; background: none; }
-  .hero picture, .view .hint, nav, .skip, .views label { display: none; }
+  .hero picture, .view .hint, nav, .skip, .ask-count, .views label { display: none; }
   .words { max-width: none; padding-block: 24px; text-align: left; }
   .buttons { justify-content: flex-start; }
   .hero .lead { margin-inline: 0; }
