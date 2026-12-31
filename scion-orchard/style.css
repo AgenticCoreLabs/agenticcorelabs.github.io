@@ -15,7 +15,7 @@
   color-scheme: dark;
 }
 * { box-sizing: border-box; margin: 0; }
-html { scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+html { scroll-padding-top: 104px; -webkit-text-size-adjust: 100%; }
 body { background: var(--page); color: var(--ink); font: 400 16px/1.625 var(--text); }
 img, svg { display: block; max-width: 100%; height: auto; }
 a { color: var(--green); text-underline-offset: 3px; }
@@ -26,7 +26,8 @@ a:hover { color: var(--green-strong); }
 .skip:focus { left: 16px; top: 16px; z-index: 3; background: var(--page); padding: 8px 16px; }
 
 /* Top */
-.top { border-bottom: 1px solid var(--line); }
+/* The bar stays in view while you scroll */
+.top { position: sticky; top: 0; z-index: 2; background: var(--page); border-bottom: 1px solid var(--line); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 8px 32px; padding-block: 16px; flex-wrap: wrap; }
 .logo img { width: 184px; }
 nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
@@ -132,7 +133,15 @@ footer { margin-top: 96px; border-top: 1px solid var(--line); padding-block: 32p
 
 /* Phone and small tablet */
 @media (max-width: 1040px) {
-  nav { gap: 0 16px; }
+  /* The logo scrolls away, the menu stays as one line that you can move sideways */
+  html { scroll-padding-top: 72px; }
+  .top { top: -61px; }
+  .bar { display: block; padding-block: 8px 0; }
+  .logo { display: flex; align-items: center; height: 52px; }
+  nav { flex-wrap: nowrap; gap: 0 20px; overflow-x: auto; scrollbar-width: none; margin-inline: -24px; padding-inline: 24px; }
+  nav::-webkit-scrollbar { display: none; }
+  nav a { white-space: nowrap; padding-block: 10px; }
+  nav a:focus-visible { outline-offset: -3px; }
   .words { padding-block: 32px 16px; }
   section.wrap { padding-top: 64px; }
   .proof, .steps, .three, .two, .split { grid-template-columns: minmax(0, 1fr); gap: 32px; }
@@ -170,6 +179,7 @@ footer { margin-top: 96px; border-top: 1px solid var(--line); padding-block: 32p
 
 /* On paper: dark words on white */
 @media print {
+  .top { position: static; }
   :root { color-scheme: light; --page: #fff; --panel: #fff; --line: #bbb; --ink: #121614; --grey: #444; --green: #0f6b5d; --amber: #7a4f00; }
   .hero { --page: #fff; background: none; }
   .hero picture, .view .hint, nav, .skip, .views label { display: none; }
