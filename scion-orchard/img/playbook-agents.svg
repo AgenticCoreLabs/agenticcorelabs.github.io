@@ -6,22 +6,22 @@
 <rect x="20" y="46" width="1282" height="854" rx="10" fill="#1A1F1C" stroke="#2C3430" stroke-width="1.2"/>
 <path d="M20 130 H1302" stroke="#2C3430"/>
 <text x="36" y="206" font-size="15" font-weight="600" fill="#F2F4F2">Lead</text>
-<text x="36" y="225" font-size="13" fill="#3EB8A4">a person</text>
+<text x="36" y="225" font-size="13" fill="#F5B84B">a person</text>
 <path d="M20 288 H1302" stroke="#2C3430"/>
 <text x="36" y="329" font-size="15" font-weight="600" fill="#F2F4F2">Scout</text>
-<text x="36" y="348" font-size="13" fill="#9DA6A1">an agent</text>
+<text x="36" y="348" font-size="13" fill="#5CCBB9">an agent</text>
 <path d="M20 376 H1302" stroke="#2C3430"/>
 <text x="36" y="417" font-size="15" font-weight="600" fill="#F2F4F2">Analyst</text>
-<text x="36" y="436" font-size="13" fill="#9DA6A1">an agent</text>
+<text x="36" y="436" font-size="13" fill="#5CCBB9">an agent</text>
 <path d="M20 464 H1302" stroke="#2C3430"/>
 <text x="36" y="540" font-size="15" font-weight="600" fill="#F2F4F2">Runner</text>
-<text x="36" y="559" font-size="13" fill="#9DA6A1">an agent</text>
+<text x="36" y="559" font-size="13" fill="#5CCBB9">an agent</text>
 <path d="M20 622 H1302" stroke="#2C3430"/>
 <text x="36" y="663" font-size="15" font-weight="600" fill="#F2F4F2">Checker</text>
-<text x="36" y="682" font-size="13" fill="#9DA6A1">an agent</text>
+<text x="36" y="682" font-size="13" fill="#5CCBB9">an agent</text>
 <path d="M20 710 H1302" stroke="#2C3430"/>
 <text x="36" y="751" font-size="15" font-weight="600" fill="#F2F4F2">Maker</text>
-<text x="36" y="770" font-size="13" fill="#9DA6A1">an agent</text>
+<text x="36" y="770" font-size="13" fill="#5CCBB9">an agent</text>
 <path d="M20 798 H1302" stroke="#2C3430"/>
 <text x="36" y="824" font-size="13" font-weight="600" fill="#9DA6A1">Hands on</text>
 <path d="M138 46 V900" stroke="#2C3430"/>
@@ -80,31 +80,31 @@
 <path d="M1282 332 L1314 332 L1314 24 L145 24 L145 209 L164 209" fill="none" stroke="#3EB8A4" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#g)"/>
 <rect x="505.772" y="11" width="310.457" height="26" rx="13" fill="#14302B" stroke="#3EB8A4" stroke-width="1.2"/>
 <text x="661" y="29" font-size="13" font-weight="600" text-anchor="middle" fill="#5CCBB9">What you learned goes into the next version</text>
-<rect x="164" y="187" width="148" height="44" rx="8" fill="#14302B" stroke="#3EB8A4" stroke-width="1.2"/>
-<text x="238" y="214" font-size="14" font-weight="600" text-anchor="middle" fill="#5CCBB9">Install</text>
-<rect x="164" y="310" width="148" height="44" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<rect x="164" y="187" width="148" height="44" rx="8" fill="#F5B84B" stroke="#F5B84B" stroke-width="1.2"/>
+<text x="238" y="214" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Install</text>
+<rect x="164" y="310" width="148" height="44" rx="8" fill="#166B5E" stroke="#166B5E" stroke-width="1.2"/>
 <text x="238" y="337" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">Check</text>
-<rect x="358" y="152" width="148" height="44" rx="8" fill="#14302B" stroke="#3EB8A4" stroke-width="1.2"/>
-<text x="432" y="179" font-size="14" font-weight="600" text-anchor="middle" fill="#5CCBB9">Ask</text>
-<rect x="358" y="222" width="148" height="44" rx="8" fill="#14302B" stroke="#3EB8A4" stroke-width="1.2"/>
-<text x="432" y="249" font-size="14" font-weight="600" text-anchor="middle" fill="#5CCBB9">Permission</text>
-<rect x="552" y="310" width="148" height="44" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<rect x="358" y="152" width="148" height="44" rx="8" fill="#F5B84B" stroke="#F5B84B" stroke-width="1.2"/>
+<text x="432" y="179" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Ask</text>
+<rect x="358" y="222" width="148" height="44" rx="8" fill="#F5B84B" stroke="#F5B84B" stroke-width="1.2"/>
+<text x="432" y="249" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Permission</text>
+<rect x="552" y="310" width="148" height="44" rx="8" fill="#166B5E" stroke="#166B5E" stroke-width="1.2"/>
 <text x="626" y="337" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">Route</text>
-<rect x="552" y="398" width="148" height="44" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<rect x="552" y="398" width="148" height="44" rx="8" fill="#166B5E" stroke="#166B5E" stroke-width="1.2"/>
 <text x="626" y="425" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">Read</text>
-<rect x="746" y="486" width="148" height="44" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<rect x="746" y="486" width="148" height="44" rx="8" fill="#166B5E" stroke="#166B5E" stroke-width="1.2"/>
 <text x="820" y="513" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">Plan</text>
-<rect x="746" y="556" width="148" height="44" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<rect x="746" y="556" width="148" height="44" rx="8" fill="#166B5E" stroke="#166B5E" stroke-width="1.2"/>
 <text x="820" y="583" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">Watch</text>
-<rect x="940" y="398" width="148" height="44" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<rect x="940" y="398" width="148" height="44" rx="8" fill="#166B5E" stroke="#166B5E" stroke-width="1.2"/>
 <text x="1014" y="425" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">Findings</text>
-<rect x="940" y="644" width="148" height="44" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<rect x="940" y="644" width="148" height="44" rx="8" fill="#166B5E" stroke="#166B5E" stroke-width="1.2"/>
 <text x="1014" y="671" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">Challenge</text>
-<rect x="1134" y="732" width="148" height="44" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<rect x="1134" y="732" width="148" height="44" rx="8" fill="#166B5E" stroke="#166B5E" stroke-width="1.2"/>
 <text x="1208" y="759" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">Make</text>
-<rect x="1134" y="644" width="148" height="44" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<rect x="1134" y="644" width="148" height="44" rx="8" fill="#166B5E" stroke="#166B5E" stroke-width="1.2"/>
 <text x="1208" y="671" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">Compare</text>
-<rect x="1134" y="310" width="148" height="44" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<rect x="1134" y="310" width="148" height="44" rx="8" fill="#166B5E" stroke="#166B5E" stroke-width="1.2"/>
 <text x="1208" y="337" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">Save</text>
 <rect x="20" y="925" width="34" height="18" rx="9" fill="#33280F" stroke="#A07A30" stroke-width="1.2"/>
 <text x="64" y="939" font-size="13" fill="#9DA6A1">A business word that a person must check before this phase goes on</text>

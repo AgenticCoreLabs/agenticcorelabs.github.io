@@ -36,7 +36,7 @@
   "sameAs": ["https://github.com/AgenticCoreLabs/scion-orchard-rs", "https://github.com/AgenticCoreLabs/scion-orchard-js"]
 }
 </script>
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <script src="count.js?v=1" defer></script>
 </head>
 <body>
@@ -66,7 +66,12 @@
       <p class="buttons"><a class="button main" href="#editions">Get it free</a> <a class="button" href="https://github.com/AgenticCoreLabs/scion-orchard-demos">Try a demo</a></p>
       <p class="facts">v0.1.0, early release. Free under Apache-2.0. Works next to Git, on your own computer.</p>
     </div>
-    <img src="img/cabinet.webp" width="935" height="980" fetchpriority="high" alt="A Playbook in a golden frame. Inside it are the code map and checked words. AI does the steps, and a person says yes. Below it is a drawer full of files: the signed store, on your machine or server.">
+  </div>
+  <div class="blocks">
+    <div class="b-sage"><img src="img/cabinet.webp" width="935" height="980" fetchpriority="high" alt="A Playbook in a golden frame. Inside it are the code map and checked words. AI does the steps, and a person says yes. Below it is a drawer full of files: the signed store, on your machine or server."></div>
+    <p class="b-green"><span>The AI <span class="name">does the steps.</span></span></p>
+    <p class="b-amber">You say yes.</p>
+    <p class="b-red">Rule broken? Refused.</p>
   </div>
 </section>
 
@@ -112,7 +117,7 @@
       <svg class="phone" viewBox="0 0 300 330" role="img" aria-label="withTax is used by totalPrice. totalPrice is used by checkout and invoiceText. checkout is used by postOrder.">
       <g fill="none" stroke="#6E7872" stroke-width="2"><path d="M24 40V290M24 124C24 164 150 150 150 194"/></g>
       <g fill="#1A1F1C" stroke="#F2F4F2" stroke-width="3.5"><circle cx="24" cy="116" r="9"/><circle cx="24" cy="204" r="9"/><circle cx="150" cy="204" r="9"/><circle cx="24" cy="292" r="9"/></g>
-      <circle cx="24" cy="28" r="9" fill="#1A1F1C" stroke="#3EB8A4" stroke-width="3.5"/>
+      <circle cx="24" cy="28" r="9" fill="#1A1F1C" stroke="#F5B84B" stroke-width="3.5"/>
       <g fill="#F2F4F2" font-size="16" font-weight="700"><text x="44" y="27">withTax</text><text x="44" y="115">totalPrice</text><text x="44" y="203">checkout</text><text x="170" y="203">invoiceText</text><text x="44" y="291">postOrder</text></g>
       <g fill="#9DA6A1" font-size="14"><text x="44" y="46">you change this one</text><text x="44" y="134">prices.js</text><text x="44" y="222">checkout.js</text><text x="170" y="222">invoice.js</text><text x="44" y="310">api.js, three links away</text></g>
     </svg>
@@ -222,8 +227,8 @@
       </ol>
       <p class="hint note">The <span class="late">brown words</span> are business words that a person checks.</p>
   <figure>
-    <div class="wide" tabindex="0" role="group" aria-label="Picture of a Playbook with AI agents"><img class="big" src="img/playbook-agents.svg" width="1322" height="958" loading="lazy" alt="A Playbook with six phases from left to right. From top to bottom: one person, the lead, and five AI agents named scout, analyst, runner, checker and maker. Five phases can wait for a word that a person must check"></div>
-    <figcaption class="note"><a href="https://github.com/morluto/rea">REA</a> is an open tool with which an AI looks inside software. The picture is drawn by a script from an example in the <a href="https://github.com/AgenticCoreLabs/scion-orchard-demos">demos</a>. The wait for a checked word is off until you turn it on. <a href="img/playbook-agents.svg">Open the full picture</a></figcaption>
+    <div class="wide" tabindex="0" role="group" aria-label="Picture of a Playbook with AI agents"><img class="big" src="img/playbook-agents.svg?v=2" width="1322" height="958" loading="lazy" alt="A Playbook with six phases from left to right. From top to bottom: one person, the lead, and five AI agents named scout, analyst, runner, checker and maker. Five phases can wait for a word that a person must check"></div>
+    <figcaption class="note"><a href="https://github.com/morluto/rea">REA</a> is an open tool with which an AI looks inside software. The picture is drawn by a script from an example in the <a href="https://github.com/AgenticCoreLabs/scion-orchard-demos">demos</a>. The wait for a checked word is off until you turn it on. <a href="img/playbook-agents.svg?v=2">Open the full picture</a></figcaption>
   </figure>
     </div>
     <div class="view teams">
@@ -284,7 +289,7 @@
         <li>You need a current stable Rust, and you build it once</li>
         <li>It has fewer commands than the JavaScript edition</li>
       </ul>
-<pre role="group" tabindex="0" aria-label="Commands to get the Rust edition"><code>git clone https://github.com/AgenticCoreLabs/<wbr>scion-orchard-rs
+<pre role="group" tabindex="0" aria-label="Commands to get the Rust edition"><code>git clone https://github.com/AgenticCoreLabs/<wbr><span class="name">scion-orchard-rs</span>
 cd scion-orchard-rs
 cargo build --release</code></pre>
       <p class="links"><a class="button main" href="https://github.com/AgenticCoreLabs/scion-orchard-rs">Get the Rust edition</a> <a href="https://github.com/AgenticCoreLabs/scion-orchard-rs/blob/main/docs/GETTING-STARTED.md">Getting started with Rust</a></p>
@@ -296,7 +301,7 @@ cargo build --release</code></pre>
         <li>No packages to install, and nothing to build</li>
         <li>More than 380 commands, each one explained</li>
       </ul>
-<pre role="group" tabindex="0" aria-label="Commands to get the JavaScript edition"><code>git clone https://github.com/AgenticCoreLabs/<wbr>scion-orchard-js
+<pre role="group" tabindex="0" aria-label="Commands to get the JavaScript edition"><code>git clone https://github.com/AgenticCoreLabs/<wbr><span class="name">scion-orchard-js</span>
 cd scion-orchard-js
 bin/orchard --help</code></pre>
       <p class="links"><a class="button main" href="https://github.com/AgenticCoreLabs/scion-orchard-js">Get the JavaScript edition</a> <a href="https://github.com/AgenticCoreLabs/scion-orchard-js/blob/main/docs/GETTING-STARTED.md">Getting started with JavaScript</a></p>
@@ -358,14 +363,14 @@ bin/orchard --help</code></pre>
   </div>
 </section>
 
-<section class="band deep last">
+<section class="band amber last">
   <div class="wrap pair">
     <div>
       <h2>Try it.</h2>
       <p class="lead">Free and open source. Five commands to your first answer.</p>
       <p class="buttons"><a class="button main" href="https://github.com/AgenticCoreLabs/scion-orchard-demos">Try a demo</a> <a class="button" href="https://github.com/AgenticCoreLabs/scion-orchard-rs">Rust edition</a> <a class="button" href="https://github.com/AgenticCoreLabs/scion-orchard-js">JavaScript edition</a></p>
     </div>
-    <img src="img/tree.webp" width="522" height="540" loading="lazy" alt="">
+    <img src="img/tree-dark-ink.svg" width="522" height="540" loading="lazy" alt="">
   </div>
 </section>
 
